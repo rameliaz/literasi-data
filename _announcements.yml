@@ -1,0 +1,19 @@
+# This file controls the optional site-wide announcement bar.
+# Quarto reads this file via metadata-files in _quarto.yml.
+#
+# Important: this file cannot be completely empty. Keep at least "{}" when no announcement is active.
+# Docs: https://quarto.org/docs/websites/website-tools.html#announcement-bar
+
+# Default state (no announcement):
+# {}
+
+# To enable an announcement, comment out the "{}" and add the following content, customizing as needed:
+website:
+  announcement:
+    icon: info-circle
+    dismissable: false
+    content: '**Isi kuesioner evaluasi proses mentoring [dengan mengklik tautan ini](https://docs.google.com/forms/d/e/1FAIpQLSfY4rnsLyCdMu-dWyXKwBa1CZ-qZ4YmOpf0Nspy_kddIh4VPg/viewform?usp=header) paling lambat Jumat, 4 Desember 2026. Terima kasih!**'
+    type: primary
+    position: below-navbar
+
+
